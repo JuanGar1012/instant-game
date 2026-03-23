@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Rift Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-glow background-glow-a"></div>
+  <div class="background-glow background-glow-b"></div>
+  <main class="layout">
+    <section class="hero">
+      <p class="eyebrow">NEON RIFT // SOLO MATCH</p>
+      <h1>Rave-lit survival FPS arena.</h1>
+      <p class="lede">
+        Drop into a clean square arena, face the bot immediately, and survive escalating rounds.
+        Difficulty scales from 1 to 5 with smarter tracking, faster strafes, and tighter aim.
+      </p>
+      <div class="instructions">
+        <span><strong>Up / Down</strong> move</span>
+        <span><strong>Left / Right</strong> turn</span>
+        <span><strong>Space</strong> shoot</span>
+      </div>
+    </section>
+
+    <section class="game-shell">
+      <div id="gameFrame" class="canvas-frame">
+        <canvas id="gameCanvas" width="720" height="720" aria-label="First person shooter arena"></canvas>
+        <div id="startOverlay" class="start-overlay">
+          <div class="start-card">
+            <p class="message-kicker">Neon Rift</p>
+            <h2>Square arena. Instant duel.</h2>
+            <p>Pick a difficulty, hit Start Game, and the arena jumps to fullscreen.</p>
+            <label for="difficulty" class="start-label">Difficulty</label>
+            <select id="difficulty" aria-label="Select difficulty">
+              <option value="1">1 // Warmup</option>
+              <option value="2">2 // Pulse</option>
+              <option value="3" selected>3 // Surge</option>
+              <option value="4">4 // Voltage</option>
+              <option value="5">5 // Overdrive</option>
+            </select>
+            <button id="startButton" type="button">Start Game</button>
+          </div>
+        </div>
+        <div id="messageOverlay" class="message-overlay">
+          <div class="message-card">
+            <p class="message-kicker">Arena offline</p>
+            <h2>Load into the square arena.</h2>
+            <p>Press Start Match to spawn face-to-face with the first bot. Space fires through the center reticle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
